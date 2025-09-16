@@ -1,0 +1,136 @@
+/* Simple responsive styling */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: Inter, Arial, sans-serif;
+  background: linear-gradient(180deg, #0f1724 0%, #071029 100%);
+  color: #f8fafc;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.container {
+  width: 100%;
+  max-width: 520px;
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.04);
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(2,6,23,0.6);
+}
+
+header h1 {
+  font-size: 1.6rem;
+  text-align: center;
+  color: #a7f3d0;
+  margin-bottom: 6px;
+}
+.subtitle {
+  text-align: center;
+  color: #94a3b8;
+  margin-bottom: 16px;
+}
+
+/* Controls */
+.controls {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.difficulties {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+.diff-btn {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.06);
+  color: #e6eef6;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+.diff-btn:hover { transform: translateY(-2px); }
+.diff-btn.active {
+  background: linear-gradient(90deg,#10b981,#06b6d4);
+  color: #051124;
+  box-shadow: 0 6px 18px rgba(6,182,212,0.14);
+}
+
+/* Info */
+.info {
+  display:flex;
+  justify-content: space-between;
+  color: #cbd5e1;
+  font-size: 0.95rem;
+  padding: 0 8px;
+}
+
+/* Game box */
+.game-box {
+  display: flex;
+  gap: 8px;
+  margin: 14px 0;
+}
+#guessInput {
+  flex: 1;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(255,255,255,0.06);
+  background: rgba(255,255,255,0.02);
+  color: #f8fafc;
+  font-size: 1rem;
+}
+#guessInput::placeholder { color: #93c5fd; opacity: 0.6; }
+
+button {
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+#checkBtn {
+  background: linear-gradient(90deg,#3b82f6,#06b6d4);
+  color: #fff;
+}
+.secondary {
+  background: rgba(255,255,255,0.04);
+  color: #e2e8f0;
+  border: 1px solid rgba(255,255,255,0.04);
+}
+
+/* Message */
+.message {
+  margin-top: 8px;
+  padding: 12px;
+  border-radius: 8px;
+  background: rgba(255,255,255,0.02);
+  border: 1px solid rgba(255,255,255,0.03);
+  color: #c7f9e9;
+  text-align: center;
+}
+
+/* Stats */
+.stats {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 14px;
+  color: #94a3b8;
+  font-size: 0.95rem;
+}
+
+/* Footer */
+footer { text-align:center; margin-top: 14px; color: #6b7280; font-size: 0.8rem; }
+
+/* Responsive */
+@media (max-width:420px) {
+  .game-box { flex-direction: column; }
+  #guessInput { width: 100%; }
+  .diff-btn { padding: 8px 10px; }
+}
